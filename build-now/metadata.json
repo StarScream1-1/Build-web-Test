@@ -1,0 +1,6 @@
+{
+  "name": "Build now",
+  "description": "A premium construction marketplace and vehicle rental application featuring beautiful blue, purple, and orange gradients, full cart and booking integration, an admin dashboard, and AI-powered support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
